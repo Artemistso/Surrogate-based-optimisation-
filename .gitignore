@@ -2,3 +2,5 @@
 
 !.gitignore
 !NNmultiobjective.py
+!Tree_multiobjective_pareto.py
+!XGBoost_multi.py
